@@ -42,10 +42,8 @@ symboltype = diamond   #Sets the default symbol type.
 symbolsize = 2.0       #Sets the default symbol size.
 
 [screen]
-width = 570            #The width (in pixels) of the 
-                       # X window produced by .show().
-height = 570           #The height (in pixels) of the
-                       # X window produced by .show().
+width = 570            #The width (in pixels) of the X window produced by .show().
+height = 570           #The height (in pixels) of the X window produced by .show().
 persistent = yes       #Normally every invocation of 
                        # .show() creates a new X window. 
                        # This can be annoying during 
