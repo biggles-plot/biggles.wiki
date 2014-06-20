@@ -6,7 +6,10 @@ Biggles provides a set of objects useful in the creation of scientific plots. Si
 
 If you're new to Biggles, I suggest taking a look at the [examples](https://github.com/nolta/biggles/tree/master/examples) first.
 
-Biggles objects break into two categories: [containers](Containers) and [components](Components). Containers are things like plots and tables, and can be turned into graphical output. Components can't be visualized on their own, but only when added to containers. Containers can contain other containers.
+Biggles objects break into two categories: 
+
+* [containers](Containers): Containers are things like plots and tables, and can be turned into graphical output. Containers can contain other containers.
+* [components](Components): Components can't be visualized on their own, but only when added to containers. 
 
 ## TeX emulation
 
@@ -14,8 +17,6 @@ Biggles includes a simple TeX emulator which recognizes subscripts, superscripts
 
 A few notes and extensions:
 
-You need to enclose math-mode material in '$', i.e. "$\alpha$" not "\alpha". 
-
-Normally, Python strings are interpreted as C strings. For example, "\nu" <==> [newline] + [character u]. One way around this is to use Python's raw string notation by prepending an "r" to the string (i.e., r"\nu"). Or you could say "\\nu". 
-
-For a degree symbol (°), use "\degree" instead of "^\circ".
+* You need to enclose math-mode material in `$`, i.e. `"$\alpha$"` not `"\alpha"`. 
+* Normally, Python strings are interpreted as C strings. For example, `"\nu"` <==> [newline] + [character u]. One way around this is to use Python's raw string notation by prepending an `"r"` to the string (i.e., `r"\nu"`). Or you could say `"\\nu"`. 
+* For a degree symbol (°), use `"\degree"` instead of `"^\circ"`.
