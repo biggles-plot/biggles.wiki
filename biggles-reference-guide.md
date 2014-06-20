@@ -10,6 +10,8 @@ Biggles objects break into two categories:
 * [containers](Containers): Containers are things like plots and tables, and can be turned into graphical output. Containers can contain other containers.
 * [components](Components): Components can't be visualized on their own, but only when added to containers. 
 
+See the [style](Style), [config](Config) and [lightweight plotting](Lightweight Plotting) pages (linked above) for further information on using biggles.
+
 ## TeX emulation
 Biggles includes a simple TeX emulator which recognizes subscripts, superscripts, and many of the math symbol definitions from Appendix F of The TeXbook. All text strings passed to Biggles are interpreted as TeX.
 
