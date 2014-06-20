@@ -1,4 +1,3 @@
-## biggles: simple, elegant python plotting
 Welcome to biggles! On this page you will find documentation, examples, and information about contributing and reporting bugs.
 
 ## Documentation
