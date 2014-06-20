@@ -7,6 +7,7 @@ Macports:
     $ sudo port install py27-biggles
 
 Homebrew:
+
 To install with homebrew, you will need to download the package directly from GitHub.
 
     $ brew install plotutils --with-x11
