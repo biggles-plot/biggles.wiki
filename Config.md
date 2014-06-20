@@ -34,7 +34,8 @@ There are quite a few parameters in config.ini, but most don't need to be change
 [default]
 fontface = HersheySans #Sets the default font face. HersheySerif or HersheySans is 
                        # recommended if you have any TeX math-mode material.
-fontsize_min = 1.25    #Sets the minimum fontsize (relative to the size of the plotting window).
+fontsize_min = 1.25    #Sets the minimum fontsize (relative to the size of the 
+                       # plotting window).
 symboltype = diamond   #Sets the default symbol type.
 symbolsize = 2.0       #Sets the default symbol size.
 
