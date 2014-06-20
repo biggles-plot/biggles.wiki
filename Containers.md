@@ -79,7 +79,7 @@ Axis Attributes (in glorious RandomOrder®):
   .ticks_style = dictionary
   .draw_ticks = 0 | 1
   ```
-  If .ticks is set to None they will be automagically generated. If set to an integer n, n equally spaced ticks will be drawn. You can provide your own values by setting `.ticks` to a sequence.
+  If `.ticks` is set to None they will be automagically generated. If set to an integer n, n equally spaced ticks will be drawn. You can provide your own values by setting `.ticks` to a sequence.
   ```
   .ticklabels = None | string-list 
   .ticklabels_dir = +1 | -1 
@@ -165,7 +165,7 @@ Attributes: (in addition to the basic `FramedPlot` ones)
 
 **HammerAitoffPlot ( l0=0, b0=0, rot=0 )**
 
-This plot implements Hammer-Aitoff coordinates, which are an equal-area projection of the sphere into the plane, commonly used in astrophysics. The spherical coordinates l and `b are used where l runs from -pi to pi and b from -pi/2 to pi/2. The equator is b=0, and b = +/-pi/2 are the north/south poles. If you want to use this to plot maps of the globe, then l and b are east longitude and north latitude. Here's an example. You build a plot by adding components, using:
+This plot implements Hammer-Aitoff coordinates, which are an equal-area projection of the sphere into the plane, commonly used in astrophysics. The spherical coordinates l and `b are used where l runs from -pi to pi and b from -pi/2 to pi/2. The equator is b=0, and b = +/-pi/2 are the north/south poles. If you want to use this to plot maps of the globe, then l and b are east longitude and north latitude. Here's an [example](https://github.com/nolta/biggles/blob/master/examples/example7.py). You build a plot by adding components, using:
 ```
 p.add( component... )
 ```
