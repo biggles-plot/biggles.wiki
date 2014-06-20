@@ -1,7 +1,6 @@
 [overview](biggles reference guide) : [containers](Containers) : [components](Components) : [style](Style) : [config](Config) : [lightweight plotting](Functions)
 
 ## Overview
-
 Biggles provides a set of objects useful in the creation of scientific plots. Since the goal is complete customization, plots are created by composing sets of simple objects.
 
 If you're new to Biggles, I suggest taking a look at the [examples](https://github.com/nolta/biggles/tree/master/examples) first.
@@ -12,7 +11,6 @@ Biggles objects break into two categories:
 * [components](Components): Components can't be visualized on their own, but only when added to containers. 
 
 ## TeX emulation
-
 Biggles includes a simple TeX emulator which recognizes subscripts, superscripts, and many of the math symbol definitions from Appendix F of The TeXbook. All text strings passed to Biggles are interpreted as TeX.
 
 A few notes and extensions:
