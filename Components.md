@@ -13,7 +13,7 @@ Draws circles centered at (x,y) with radius r.
 **Contour ( z[,], x[], y[], z0 ) / Contours ( z[,], x[]=None, y[]=None, (zrange)=None )**
 
 Draws isocontours for a given 2D Numeric matrix z. The first index of z is plotted along the x-axis and the second index along the y-axis, at the values given by the vectors x and y.
-* Abbreviated keywords: (none)
+* Abbreviated keywords: func_linestyle, func_color, func_linewidth
 * Examples: 8
 
 **Curve ( x[], y[] )**
