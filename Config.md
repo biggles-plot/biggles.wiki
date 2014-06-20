@@ -1,11 +1,11 @@
 [overview](biggles reference guide) : [containers](Containers) : [components](Components) : [style](Style) : [config](Config) : [lightweight plotting](Lightweight Plotting)
 
 ## files
-Biggles looks for two configuration files when it loads: the site-wide config.ini (located in the same directory as the Biggles source files), and per-user ~/.biggles. User trumps site.
+Biggles looks for two configuration files when it loads: the site-wide [`config.ini`](https://github.com/nolta/biggles/blob/master/biggles/config.ini) (located in the same directory as the Biggles source files), and per-user `~/.biggles`. User trumps site.
 
-The format should be clear from looking at config.ini, and you can get all the details [here](https://docs.python.org/2/library/configparser.html).
+The format should be clear from looking at `config.ini`, and you can get all the details [here](https://docs.python.org/2/library/configparser.html).
 
-For example, here's my .biggles file:
+For example, here's my `.biggles` file:
 
 ```
 % cat ~/.biggles
