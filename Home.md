@@ -1,6 +1,8 @@
 Simple, elegant python plotting.
 
 ## Installation
+Biggles requires numpy and GNU [plotutils](http://www.gnu.org/software/plotutils/).
+
 Macports:
 
     $ sudo port install plotutils +x11
@@ -19,3 +21,6 @@ We are working to add more inline documentation directly into the biggles source
 
 ## Examples
 See the [examples](https://github.com/nolta/biggles/tree/master/examples) in the biggles source.
+
+## Contributing
+Biggles was created by Mike Nolta and currently has few other contributors. If you are interested in helping to further develop the package, see our current issues, fork us on GitHub and send us a pull request!
