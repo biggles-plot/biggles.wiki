@@ -1,7 +1,7 @@
 Simple, elegant python plotting.
 
 ## Installation
-Biggles requires numpy and GNU [plotutils](http://www.gnu.org/software/plotutils/).
+Biggles requires [numpy](http://www.numpy.org/) and GNU [plotutils](http://www.gnu.org/software/plotutils/).
 
 Macports:
 
@@ -13,7 +13,7 @@ Homebrew:
 To install with homebrew, you will need to download the package directly from GitHub. Then follow these steps.
 
     $ brew install plotutils --with-x11
-    $ cd /path/to/biggles/download
+    $ cd /path/to/biggles/
     $ python setup.py install
 
 ## Documentation
