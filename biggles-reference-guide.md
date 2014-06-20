@@ -4,7 +4,7 @@
 
 Biggles provides a set of objects useful in the creation of scientific plots. Since the goal is complete customization, plots are created by composing sets of simple objects.
 
-If you're new to Biggles, I suggest taking a look at the examples first.
+If you're new to Biggles, I suggest taking a look at the [examples](https://github.com/nolta/biggles/tree/master/examples) first.
 
 Biggles objects break into two categories: [containers](Containers) and [components](Components). Containers are things like plots and tables, and can be turned into graphical output. Components can't be visualized on their own, but only when added to containers. Containers can contain other containers.
 
