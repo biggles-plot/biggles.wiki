@@ -6,7 +6,7 @@ Biggles provides a set of objects useful in the creation of scientific plots. Si
 
 If you're new to Biggles, I suggest taking a look at the examples first.
 
-Biggles objects break into two categories: containers and components. Containers are things like plots and tables, and can be turned into graphical output. Components can't be visualized on their own, but only when added to containers. Containers can contain other containers.
+Biggles objects break into two categories: [containers](Containers) and [components](Components). Containers are things like plots and tables, and can be turned into graphical output. Components can't be visualized on their own, but only when added to containers. Containers can contain other containers.
 
 ## TeX emulation
 
