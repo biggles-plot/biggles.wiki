@@ -31,7 +31,7 @@ Line types are specified by name. Valid names include:
 
 **symboltype = character | string**
 
-Symbol types can be specified by name or by character. If a character (ie a string of length 1) the font character is used as the plot symbol. Valid symbol names include:
+Symbol types can be specified by name or by character. If a character (i.e., a string of length 1) the font character is used as the plot symbol. Valid symbol names include:
 ```
     "none"                    "filled circle"
     "dot"                     "filled square"
