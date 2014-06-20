@@ -1,5 +1,4 @@
-# biggles reference guide
-[overview](Home) : [containers](Containers) : [components](Components) : [style](Style) : [config](Config) : [lightweight plotting](Functions)
+[overview](biggles reference guide) : [containers](Containers) : [components](Components) : [style](Style) : [config](Config) : [lightweight plotting](Functions)
 
 ## Overview
 
