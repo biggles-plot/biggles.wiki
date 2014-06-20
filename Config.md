@@ -1,6 +1,6 @@
 [overview](biggles reference guide) : [containers](Containers) : [components](Components) : [style](Style) : [config](Config) : [lightweight plotting](Lightweight Plotting)
 
-## files
+## configuration files
 Biggles looks for two configuration files when it loads: the site-wide [`config.ini`](https://github.com/nolta/biggles/blob/master/biggles/config.ini) (located in the same directory as the Biggles source files), and per-user `~/.biggles`. User trumps site.
 
 The format should be clear from looking at `config.ini`, and you can get all the details [here](https://docs.python.org/2/library/configparser.html).
@@ -28,7 +28,7 @@ is equivalent to
 biggles.configure( 'default', 'fontface', 'HersheySerif' )
 ```
 
-
+## commonly used parameters
 There are quite a few parameters in config.ini, but most don't need to be changed. Here are a few which users might want to override:
 ```
 [default]
