@@ -34,7 +34,8 @@ There are quite a few parameters in config.ini, but most don't need to be change
 [default]
 
 fontface = HersheySans
-#Sets the default font face. HersheySerif or HersheySans is recommended if you have any TeX math-mode material.
+#Sets the default font face. HersheySerif or HersheySans is 
+#recommended if you have any TeX math-mode material.
 fontsize_min = 1.25
 #Sets the minimum fontsize (relative to the size of the plotting window).
 symboltype = diamond
@@ -54,7 +55,8 @@ persistent = yes
 [printer]
 
 command = lpr
-#Sets the command used to print plots. Specifically, postscript output is piped to this command.
+#Sets the command used to print plots. Specifically, postscript 
+#output is piped to this command.
 paper = letter
 #Sets the printer paper size.
 ```
