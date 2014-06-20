@@ -1,4 +1,4 @@
-Welcome to biggles! On this page you will find documentation, examples, and information about contributing and reporting bugs.
+Welcome to biggles! On this page you will find documentation, examples, information about contributing and how to report a bug.
 
 ## Documentation
 We are working to add more inline documentation directly into the biggles source code. For complete documentation, see the [Reference Guide](biggles reference guide).
