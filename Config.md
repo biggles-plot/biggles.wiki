@@ -33,9 +33,9 @@ There are quite a few parameters in config.ini, but most don't need to be change
 ```
 [default]
 fontface = HersheySans #Sets the default font face. HersheySerif or HersheySans is 
-                       #  recommended if you have any TeX math-mode material.
+                       # recommended if you have any TeX math-mode material.
 fontsize_min = 1.25    #Sets the minimum fontsize (relative to the size of the 
-                       #  plotting window).
+                       # plotting window).
 symboltype = diamond   #Sets the default symbol type.
 symbolsize = 2.0       #Sets the default symbol size.
 
@@ -43,12 +43,12 @@ symbolsize = 2.0       #Sets the default symbol size.
 width = 570            #The width (in pixels) of the X window produced by .show().
 height = 570           #The height (in pixels) of the X window produced by .show().
 persistent = yes       #Normally every invocation of .show() creates a new X window. 
-                       #  This can be annoying during interactive use, so biggles
-                       #  reuses the X window when it thinks it's not being called 
-                       #  by a script. Set this to no to disable this behavior.
+                       # This can be annoying during interactive use, so biggles
+                       # reuses the X window when it thinks it's not being called 
+                       # by a script. Set this to no to disable this behavior.
 
 [printer]
 command = lpr          #Sets the command used to print plots. Specifically, postscript 
-                       #  output is piped to this command.
+                       # output is piped to this command.
 paper = letter         #Sets the printer paper size.
 ```
