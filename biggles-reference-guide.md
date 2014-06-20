@@ -8,7 +8,32 @@ If you're new to Biggles, I suggest taking a look at the [examples](https://gith
 Biggles objects break into two categories: 
 
 * [containers](Containers): Containers are things like plots and tables, and can be turned into graphical output. Containers can contain other containers.
+
+  ```
+  FramedArray
+  FramedPlot 
+  HammerAitoffPlot
+  Plot
+  Table
+  ```  
+
 * [components](Components): Components can't be visualized on their own, but only when added to containers. 
+
+  ```
+  Circle(s)           Geodesic
+  Contour(s)          Histogram
+  Curve               LineX
+  DataBox             LineY
+  DataInset           PlotBox
+  DataLabel/Label     PlotInset/Inset
+  DataLine/Line       PlotKey
+  Ellipse(s)          PlotLabel
+  ErrorBarsX          PlotLine
+  ErrorBarsY          Point(s)
+  FillAbove           Slope
+  FillBelow           SymmetricErrorBarsX
+  FillBetween         SymmetricErrorBarsY
+  ```
 
 See the [style](Style), [config](Config) and [lightweight plotting](Lightweight Plotting) pages (linked above) for further information on using biggles.
 
