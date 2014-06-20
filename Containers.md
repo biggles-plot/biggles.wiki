@@ -202,7 +202,9 @@ Attributes:
   ```
   .cellpadding = number
   .cellspacing = number
+  .align_interiors = True | False
   ```
+  Setting `.align_interiors` attempts to align the axes interiors so that the output looks more like a `FramedArray`.
 
 ## container methods
 These methods and attributes are common to all containers.
