@@ -26,8 +26,8 @@ Basic Attributes:
 * axis scaling
 
   ```
-  .xlog = False | True  
-  .ylog = False | True
+  .xlog = 0 | 1  
+  .ylog = 0 | 1
   ```
   If 1 use log scaling, otherwise linear.
 
