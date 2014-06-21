@@ -20,10 +20,12 @@ Biggles objects break into two categories:
 * [components](Components): Components can't be visualized on their own, but only when added to containers. 
 
   ```
-  Circle(s) Contour(s) Curve DataArc DataBox DataInset DataLabel/Label DataLine/Line Density 
-  Ellipse(s) ErrorBarsX/Y FillAbove FillBelow FillBetween Geodesic Histogram LineX/Y LowerLimit 
-  PlotArc PlotBox PlotInset/Inset PlotKey PlotLabel PlotLine Point(s) Slope SymmetricErrorBarsX/Y 
-  UpperLimit
+  Circle(s) Contour(s) Curve DataArc DataBox DataInset 
+  DataLabel/Label DataLine/Line Density 
+  Ellipse(s) ErrorBarsX/Y FillAbove FillBelow FillBetween 
+  Geodesic Histogram LineX/Y LowerLimit 
+  PlotArc PlotBox PlotInset/Inset PlotKey PlotLabel PlotLine 
+  Point(s) Slope SymmetricErrorBarsX/Y UpperLimit
   ```
 
 See the [style](Style), [config](Config) and [lightweight plotting](Lightweight Plotting) pages (linked above) for further information on using biggles.
