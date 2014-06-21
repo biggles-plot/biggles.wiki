@@ -70,6 +70,12 @@ Draws a line parallel to the [XY]-axis.
 * Abbreviated keywords: [line]color, [line]type, [line]width.
 * Examples: 5
 
+**LowerLimits ( x[], lim[] )**
+
+Draws lower limits of value lim[] at points x[].
+* Abbreviated keywords: [line]color, [line]type, [line]width.
+* Examples: (none)
+
 **Point ( x, y ) / Points ( x[], y[] )**
 
 Draws symbols at the set of points (x,y).
@@ -87,6 +93,12 @@ Draws the line y = p[1] + slope*(x - p[0]).
 Draws error bars extending from (x[i]-err[i],y[i]) to (x[i]+err[i],y[i]) for SymmetricErrorBarsX, and (x[i],y[i]-err[i]) to (x[i],y[i]+err[i]) for SymmetricErrorBarsY.
 * Abbreviated keywords: [line]color, [line]type, [line]width.
 * Examples: 4
+
+**UpperLimits ( x[], lim[] )**
+
+Draws lower limits of value lim[] at points x[].
+* Abbreviated keywords: [line]color, [line]type, [line]width.
+* Examples: (none)
 
 ## decorative components
 
