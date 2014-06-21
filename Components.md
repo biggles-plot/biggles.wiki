@@ -10,6 +10,12 @@ Draws circles centered at (x,y) with radius r.
 * Abbreviated keywords: [line]color, [line]type, [line]width.
 * Examples: (none)
 
+**ColoredPoint ( x, y, c) / ColoredPoints ( x, y, c)**
+
+Draws a set of points with colors given by c.  
+* Abbreviated keywords: (none)
+* Examples: 9
+
 **Contour ( z[,], x[], y[], z0 ) / Contours ( z[,], x[]=None, y[]=None, (zrange)=None )**
 
 Draws isocontours for a given 2D Numeric matrix z. The first index of z is plotted along the x-axis and the second index along the y-axis, at the values given by the vectors x and y.
@@ -21,6 +27,12 @@ Draws isocontours for a given 2D Numeric matrix z. The first index of z is plott
 Draws lines connecting (x[i],y[i]) to (x[i+1],y[i+1]).
 * Abbreviated keywords: [line]color, [line]type, [line]width.
 * Examples: 1, 4, 5
+
+**Density ( m[,], ( (xmin,xmax), (ymin,ymax) )**
+
+Renders an image. If m[,] is NxMx3 dimensional, the image will be colored, otherwise greyscale is used. The range tupe ( (xmin,xmax), (ymin,ymax) ) control where the image is rendered.
+* Abbreviated keywords: (none)
+* Examples: 9
 
 **Ellipse ( x, y, rx, ry, angle=None ) / Ellipses ( x[], y[], rx[], ry[], angle[]=None )**
 
