@@ -28,7 +28,7 @@ Draws lines connecting (x[i],y[i]) to (x[i+1],y[i+1]).
 * Abbreviated keywords: [line]color, [line]type, [line]width.
 * Examples: 1, 4, 5
 
-**Density ( m[,], ( (xmin,xmax), (ymin,ymax) )**
+**Density ( m[,], ( (xmin,xmax), (ymin,ymax) ) )**
 
 Renders an image. If m[,] is NxMx3 dimensional, the image will be colored, otherwise greyscale is used. The range tupe ( (xmin,xmax), (ymin,ymax) ) control where the image is rendered.
 * Abbreviated keywords: (none)
