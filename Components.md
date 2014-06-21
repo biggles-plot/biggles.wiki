@@ -104,7 +104,7 @@ Draws lower limits of value lim[] at points x[].
 
 These components represent not data necessarily, but annotations made to the plotting region. The Plot* objects take plot coordinates, where the lower-left corner of the plot is at (0,0) and the upper-right corner is at (1,1).
 
-**DataArc ( p, r, a0, a1 ) / PlotArc ( p, r, a0, a1 )**
+**DataArc ( p, r, a0, a1 ) [ == Arc ] / PlotArc ( p, r, a0, a1 )**
 
 Draw an arc about p of radius r from angle a0 to a1. Angles are in radians. Done in plot coordinates.
 * Abbreviated keywords: (none)
