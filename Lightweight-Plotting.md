@@ -6,6 +6,6 @@ These are convenience functions available as `biggles.*`. They are for quickly m
 
 Useful for scatter and line plots with a single panel. See the [source code](https://github.com/nolta/biggles/blob/master/biggles/func.py) doc string for documentation.
 
-**hist()**
+**plot_hist()**
 
-_To be added_
+Make quick histograms for an input array.  See the [source code](https://github.com/nolta/biggles/blob/master/biggles/func.py) doc string for documentation.
