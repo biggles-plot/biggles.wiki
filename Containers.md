@@ -16,6 +16,8 @@ where p is a FramedPlot object. Components are rendered in the order they're add
 
 Basic Attributes:
 
+Many of these can be sent as keywords during construction of the FramedPlot instance
+
 * axis labels
 
   ```
@@ -132,6 +134,19 @@ which lets you write
 p.frame.ticks_style["color"] = "red"
 ```
 instead.
+
+* Managed PlotKey
+
+You can always add a PlotKey to any plot, but sometimes it is
+convenient to let the FramedPlot manage a PlotKey for you. You
+can do this by sending a key on construction
+
+```python
+key=PlotKey(0.1, 0.9, halign='left')
+plt=FramedPlot(key=key)
+```
+then any components added to the plot are also added to the
+key if they have a .label attribute.
 
 **FramedArray ( nrows, ncols )**
 
