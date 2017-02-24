@@ -244,6 +244,10 @@ These methods and attributes are common to all containers.
 ```
   Save plot as an Encapsulated PostScript (EPS) file. If filename is "-" output is sent to stdout.
 ```
+.write_pdf ( filename )
+```
+  Save plot as a PDF file.
+```
 .write_img ( [type,] width, height, filename )
 ```
   Save plot as an image. Valid types are "png", "svg", and "gif". Note that the GIF images produced do not use (patented) LZW compression. If filename is "-" output is sent to stdout. If `type` is omitted the last three letters of filename are used.
