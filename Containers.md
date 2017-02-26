@@ -271,7 +271,7 @@ Save plot as a PDF file.  Additional keywords for eps creation can be sent.
 Save plot as a PNG file.  Additional keywords for eps creation can be sent
 (the image is converted from eps)
 ```python
-.write("myplot.jpg")
+.write("myplot.jpg" [, dpi=100, **kw])
 ```
 Save plot as a jpeg file.
 Additional keywords for eps creation can be sent (the image is converted
