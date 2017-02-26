@@ -251,19 +251,34 @@ These methods and attributes are common to all containers.
 ```
   Plot the object in an X window.
 ```python
-.write_eps ( filename )
+.write(filename [, type=, ..])
 ```
-  Save plot as an Encapsulated PostScript (EPS) file. If filename is "-" output is sent to stdout.
+Write the plot to do disk.  The type will be inferred from the
+extension, or can be forced using type=.  Extra keywords can be
+sent depending on the type.
 ```python
-.write_pdf ( filename )
+.write("myplot.eps")
 ```
-  Save plot as a PDF file.
+Save plot as an Encapsulated PostScript (EPS) file.  Force eps with
+`type="eps"`
+```python
+.write("myplot.pdf")
+```
+Save plot as a PDF file.
+```python
+.write("myplot.png")
+```
+Save plot as a PNG file.
+```python
+.write("myplot.jpg")
+```
+Save plot as a jpeg file.
 ```python
 .write_img ( [type,] width, height, filename )
 ```
-  Save plot as an image. Valid types are "png", "svg", and "gif". Note that the GIF images produced do not use (patented) LZW compression. If filename is "-" output is sent to stdout. If `type` is omitted the last three letters of filename are used.
+Write non anti-aliased image.  This method is much faster than the standard
+`write()` method with ant-aliasing, but the curves will have a jagged look.
+Valid types are "png", "svg", and "gif". Note that the GIF images produced do
+not use (patented) LZW compression. If filename is "-" output is sent to
+stdout. If `type` is omitted the last three letters of filename are used.
 ```python
-.psprint ( printcmd=None )
-```
-  Print the plot as PostScript using printcmd. If None, use default value ("lpr").
-
