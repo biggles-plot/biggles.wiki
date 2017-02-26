@@ -260,21 +260,16 @@ sent depending on the type.
 .write("myplot.eps" [, **kw])
 ```
 Save plot as an Encapsulated PostScript (EPS) file.  Force eps with.
-Additional keywords for eps creation can be sent.
-`type="eps"`
+`type="eps"` Additional keywords for eps creation can be sent.
 ```python
 .write("myplot.pdf", [, **kw])
 ```
-Save plot as a PDF file.
-Additional keywords for eps creation can be sent.
-`type="eps"`
+Save plot as a PDF file.  Additional keywords for eps creation can be sent.
 ```python
 .write("myplot.png" [, dpi=100, **kw])
 ```
-Save plot as a PNG file.
-Additional keywords for eps creation can be sent (the image is converted
-from eps)
-`type="eps"`
+Save plot as a PNG file.  Additional keywords for eps creation can be sent
+(the image is converted from eps)
 ```python
 .write("myplot.jpg")
 ```
