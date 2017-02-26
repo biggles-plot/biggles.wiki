@@ -257,22 +257,30 @@ Write the plot to do disk.  The type will be inferred from the
 extension, or can be forced using type=.  Extra keywords can be
 sent depending on the type.
 ```python
-.write("myplot.eps")
+.write("myplot.eps" [, **kw])
 ```
-Save plot as an Encapsulated PostScript (EPS) file.  Force eps with
+Save plot as an Encapsulated PostScript (EPS) file.  Force eps with.
+Additional keywords for eps creation can be sent.
 `type="eps"`
 ```python
-.write("myplot.pdf")
+.write("myplot.pdf", [, **kw])
 ```
 Save plot as a PDF file.
+Additional keywords for eps creation can be sent.
+`type="eps"`
 ```python
-.write("myplot.png")
+.write("myplot.png" [, dpi=100, **kw])
 ```
 Save plot as a PNG file.
+Additional keywords for eps creation can be sent (the image is converted
+from eps)
+`type="eps"`
 ```python
 .write("myplot.jpg")
 ```
 Save plot as a jpeg file.
+Additional keywords for eps creation can be sent (the image is converted
+from eps)
 ```python
 .write_img ( [type,] width, height, filename )
 ```
