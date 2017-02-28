@@ -1,4 +1,4 @@
-[overview](biggles reference guide) : [containers](Containers) : [components](Components) : [style](Style) : [config](Config) : [lightweight plotting](Lightweight Plotting)
+[overview](Reference Guide) : [containers](Containers) : [components](Components) : [style](Style) : [config](Config) : [lightweight plotting](Lightweight Plotting)
 
 ## configuration files
 Biggles looks for two configuration files when it loads: the site-wide [`config.ini`](https://github.com/nolta/biggles/blob/master/biggles/config.ini) (located in the same directory as the Biggles source files), and per-user `~/.biggles`. User trumps site.
