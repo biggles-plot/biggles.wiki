@@ -1,9 +1,9 @@
-[overview](biggles reference guide) : [containers](Containers) : [components](Components) : [style](Style) : [config](Config) : [lightweight plotting](Lightweight Plotting)
+[overview](Reference Guide) : [containers](Containers) : [components](Components) : [style](Style) : [config](Config) : [lightweight plotting](Lightweight Plotting)
 
 ## Overview
 Biggles provides a set of objects useful in the creation of scientific plots. Since the goal is complete customization, plots are created by composing sets of simple objects.
 
-If you're new to Biggles, I suggest taking a look at the [examples](https://github.com/nolta/biggles/tree/master/examples) first.
+If you're new to Biggles, I suggest taking a look at the [examples](https://github.com/biggles-plot/biggles/tree/master/examples) first.
 
 Biggles objects break into two categories: 
 
