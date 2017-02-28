@@ -1,4 +1,4 @@
-[overview](biggles reference guide) : [containers](Containers) : [components](Components) : [style](Style) : [config](Config) : [lightweight plotting](Lightweight Plotting)
+[overview](Reference Guide) : [containers](Containers) : [components](Components) : [style](Style) : [config](Config) : [lightweight plotting](Lightweight Plotting)
 
 These are convenience functions available as `biggles.*`. They are for quickly making common types of plots without using the full object-oriented interface.
 
