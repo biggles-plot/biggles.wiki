@@ -1,4 +1,4 @@
-[overview](biggles reference guide) : [containers](Containers) : [components](Components) : [style](Style) : [config](Config) : [lightweight plotting](Lightweight Plotting)
+[overview](Reference Guide) : [containers](Containers) : [components](Components) : [style](Style) : [config](Config) : [lightweight plotting](Lightweight Plotting)
 
 ## conventions
 Below, "s" means s is a string, x[] means x is a numeric sequence, m[,] means m is a 2D matrix, and (p) means p is an (x,y) tuple. Otherwise the variable is a scalar. Abbreviated keywords are those for which the portion in brackets may be omitted.
