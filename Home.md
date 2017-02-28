@@ -1,7 +1,7 @@
 Welcome to biggles! On this page you will find documentation, examples, information about contributing and how to report a bug.
 
 ## Documentation
-We are working to add more inline documentation directly into the biggles source code. For complete documentation, see the [Reference Guide](biggles reference guide).
+We are working to add more inline documentation directly into the biggles source code. For complete documentation, see the [Reference Guide](Reference Guide).
 
 ## Examples
 See the [examples](https://github.com/biggles-plot/biggles/tree/master/examples) in the biggles source.
