@@ -82,6 +82,12 @@ Draws symbols at the set of points (x,y).
 * Abbreviated keywords: [symbol]size, [symbol]type.
 * Examples: 2
 
+**Polygon ( x[], y[] )**
+
+Draws a polygon by connecting all of the points (x,y).
+* Abbreviated keywords: (none)
+* Examples: 12
+
 **Slope ( slope, p=(0,0) )**
 
 Draws the line y = p[1] + slope*(x - p[0]).
