@@ -25,7 +25,7 @@ Biggles objects break into two categories:
   Ellipse(s) ErrorBarsX/Y FillAbove FillBelow FillBetween 
   Geodesic Histogram LineX/Y LowerLimit 
   PlotArc PlotBox PlotInset/Inset PlotKey PlotLabel PlotLine 
-  Point(s) Slope SymmetricErrorBarsX/Y UpperLimit
+  Point(s) Polygon Slope SymmetricErrorBarsX/Y UpperLimit
   ```
 
 See the [style](Style), [config](Config) and [lightweight plotting](Lightweight Plotting) pages (linked above) for further information on using biggles.
