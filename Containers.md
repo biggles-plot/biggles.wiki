@@ -11,6 +11,8 @@
 This object represents a framed plot, where the axes surround the plotting region, instead of intersecting it. Here's an example. You build a plot by adding components, using:
 ```python
 p.add( component... )
+p += component
+p += component1, component2, component3
 ```
 where p is a `FramedPlot` object. Components are rendered in the order they're added.
 
@@ -153,10 +155,14 @@ key if they have a .label attribute.
 Use this container if you want to plot an array of similar plots. Here's an example. To add a component to a specific cell, use
 ```python
 a[i,j].add( component... )
+a[i,j] += component
+a[i,j] += component1, component2, component3
 ```
 where `a` is a `FramedArray` object, `i` is the row number, and `j` is the column number. You can also add a component to all the cells at once using:
 ```python
 a.add( component... )
+a += component
+a += component1, component2, component3
 ```
 
 Attributes: (in addition to the basic `FramedPlot` ones)
@@ -183,6 +189,8 @@ Attributes: (in addition to the basic `FramedPlot` ones)
 This plot implements Hammer-Aitoff coordinates, which are an equal-area projection of the sphere into the plane, commonly used in astrophysics. The spherical coordinates l and b are used where l runs from -pi to pi and b from -pi/2 to pi/2. The equator is b=0, and b = +/-pi/2 are the north/south poles. You build a plot by adding components, using:
 ```python
 p.add( component... )
+p += component
+p += component1, component2, component3
 ```
 where `p` is a `HammerAitoffPlot` object. Components are rendered in the order they're added. You can specify the coordinates of the plot center using `(l0,b0)` and a rotation about that point (`rot`).
 
