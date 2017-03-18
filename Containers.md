@@ -1,4 +1,4 @@
-[overview](Reference Guide) : [containers](Containers) : [components](Components) : [style](Style) : [config](Config) : [lightweight plotting](Lightweight Plotting)
+[Reference-Guide](Reference Guide) : [containers](Containers) : [components](Components) : [style](Style) : [config](Config) : [Lightweight-Plotting](Lightweight Plotting)
 
 ## conventions
 
